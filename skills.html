@@ -1,0 +1,1456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Skills | Vansh Choudhary</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <style>
+
+        /* =====================================================
+           SKILLS PAGE
+           ===================================================== */
+
+        .skills-page {
+
+            min-height: 100vh;
+
+            padding: 110px 7% 80px;
+
+            background:
+                radial-gradient(
+                    circle at 10% 15%,
+                    rgba(37, 99, 235, 0.14),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 90% 80%,
+                    rgba(8, 145, 178, 0.11),
+                    transparent 30%
+                ),
+
+                #0b1120;
+
+            color: #f8fafc;
+
+        }
+
+
+        /* =====================================================
+           BACK BUTTON
+           ===================================================== */
+
+        .skills-back {
+
+            position: absolute;
+
+            top: 28px;
+            left: 7%;
+
+            color: #94a3b8;
+
+            text-decoration: none;
+
+            font-size: 0.9rem;
+
+            font-weight: 600;
+
+            transition: 0.3s ease;
+
+        }
+
+
+        .skills-back:hover {
+
+            color: #60a5fa;
+
+            transform: translateX(-4px);
+
+        }
+
+
+        /* =====================================================
+           HERO
+           ===================================================== */
+
+        .skills-hero {
+
+            max-width: 1100px;
+
+            margin: 0 auto 70px;
+
+        }
+
+
+        .skills-label {
+
+            display: inline-block;
+
+            padding: 7px 14px;
+
+            margin-bottom: 20px;
+
+            border-radius: 30px;
+
+            background:
+                rgba(96, 165, 250, 0.10);
+
+            border:
+                1px solid rgba(96, 165, 250, 0.20);
+
+            color: #60a5fa;
+
+            font-size: 0.82rem;
+
+            font-weight: 700;
+
+            letter-spacing: 0.08em;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .skills-hero h1 {
+
+            max-width: 850px;
+
+            margin: 0;
+
+            font-size: clamp(3rem, 7vw, 5.5rem);
+
+            line-height: 1.02;
+
+            letter-spacing: -0.055em;
+
+        }
+
+
+        .skills-hero h1 span {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #60a5fa,
+                    #22d3ee
+                );
+
+            -webkit-background-clip: text;
+
+            background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+        }
+
+
+        .skills-hero p {
+
+            max-width: 760px;
+
+            margin-top: 28px;
+
+            color: #cbd5e1;
+
+            font-size: 1.08rem;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =====================================================
+           SKILLS CONTAINER
+           ===================================================== */
+
+        .skills-content {
+
+            max-width: 1100px;
+
+            margin: auto;
+
+        }
+
+
+        /* =====================================================
+           MAIN SKILLS GRID
+           ===================================================== */
+
+        .skills-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 22px;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        /* =====================================================
+           SKILL CARD
+           ===================================================== */
+
+        .skill-card {
+
+            position: relative;
+
+            padding: 32px;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(22, 35, 56, 0.97),
+                    rgba(17, 28, 46, 0.97)
+                );
+
+            border:
+                1px solid rgba(96, 165, 250, 0.14);
+
+            box-shadow:
+                0 20px 60px rgba(0, 0, 0, 0.20);
+
+            overflow: hidden;
+
+            transition:
+                transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+
+        }
+
+
+        .skill-card::before {
+
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+
+            height: 2px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #3b82f6,
+                    #22d3ee
+                );
+
+            opacity: 0;
+
+            transition: 0.3s ease;
+
+        }
+
+
+        .skill-card:hover {
+
+            transform: translateY(-5px);
+
+            border-color:
+                rgba(96, 165, 250, 0.28);
+
+            box-shadow:
+                0 25px 70px rgba(0, 0, 0, 0.30);
+
+        }
+
+
+        .skill-card:hover::before {
+
+            opacity: 1;
+
+        }
+
+
+        /* =====================================================
+           CARD HEADER
+           ===================================================== */
+
+        .skill-number {
+
+            display: block;
+
+            margin-bottom: 18px;
+
+            color: #60a5fa;
+
+            font-size: 0.78rem;
+
+            font-weight: 800;
+
+            letter-spacing: 0.08em;
+
+        }
+
+
+        .skill-card h2 {
+
+            margin: 0 0 12px;
+
+            color: #f8fafc;
+
+            font-size: 1.45rem;
+
+        }
+
+
+        .skill-card > p {
+
+            margin: 0 0 24px;
+
+            color: #94a3b8;
+
+            line-height: 1.7;
+
+            font-size: 0.94rem;
+
+        }
+
+
+        /* =====================================================
+           TECHNOLOGY TAGS
+           ===================================================== */
+
+        .skill-tags {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 9px;
+
+        }
+
+
+        .skill-tag {
+
+            padding: 8px 12px;
+
+            border-radius: 8px;
+
+            background:
+                rgba(96, 165, 250, 0.07);
+
+            border:
+                1px solid rgba(96, 165, 250, 0.13);
+
+            color: #cbd5e1;
+
+            font-size: 0.82rem;
+
+            font-weight: 600;
+
+            transition: 0.25s ease;
+
+        }
+
+
+        .skill-tag:hover {
+
+            color: #ffffff;
+
+            background:
+                rgba(96, 165, 250, 0.13);
+
+            border-color:
+                rgba(96, 165, 250, 0.28);
+
+            transform: translateY(-2px);
+
+        }
+
+
+        /* =====================================================
+           PROFICIENCY SECTION
+           ===================================================== */
+
+        .proficiency-card {
+
+            margin-bottom: 30px;
+
+            padding: 32px;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(22, 35, 56, 0.97),
+                    rgba(17, 28, 46, 0.97)
+                );
+
+            border:
+                1px solid rgba(96, 165, 250, 0.14);
+
+        }
+
+
+        .proficiency-card h2 {
+
+            margin-top: 0;
+
+            margin-bottom: 8px;
+
+            font-size: 1.45rem;
+
+        }
+
+
+        .proficiency-card > p {
+
+            color: #94a3b8;
+
+            line-height: 1.7;
+
+        }
+
+
+        .progress-list {
+
+            margin-top: 28px;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 24px 35px;
+
+        }
+
+
+        .progress-item {
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 9px;
+
+        }
+
+
+        .progress-header {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+        }
+
+
+        .progress-name {
+
+            color: #e2e8f0;
+
+            font-size: 0.9rem;
+
+            font-weight: 600;
+
+        }
+
+
+        .progress-status {
+
+            color: #60a5fa;
+
+            font-size: 0.78rem;
+
+            font-weight: 700;
+
+        }
+
+
+        .progress-bar {
+
+            width: 100%;
+
+            height: 6px;
+
+            border-radius: 20px;
+
+            background:
+                rgba(148, 163, 184, 0.10);
+
+            overflow: hidden;
+
+        }
+
+
+        .progress-fill {
+
+            height: 100%;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #2563eb,
+                    #22d3ee
+                );
+
+        }
+
+
+        /* =====================================================
+           CURRENTLY LEARNING
+           ===================================================== */
+
+        .learning-card {
+
+            margin-bottom: 30px;
+
+            padding: 38px;
+
+            border-radius: 22px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(37, 99, 235, 0.09),
+                    rgba(8, 145, 178, 0.06)
+                );
+
+            border:
+                1px solid rgba(96, 165, 250, 0.15);
+
+        }
+
+
+        .learning-card h2 {
+
+            margin-top: 0;
+
+            margin-bottom: 12px;
+
+            font-size: 1.6rem;
+
+        }
+
+
+        .learning-card > p {
+
+            max-width: 760px;
+
+            color: #cbd5e1;
+
+            line-height: 1.8;
+
+        }
+
+
+        .learning-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 15px;
+
+            margin-top: 28px;
+
+        }
+
+
+        .learning-item {
+
+            padding: 20px;
+
+            border-radius: 14px;
+
+            background:
+                rgba(255, 255, 255, 0.035);
+
+            border:
+                1px solid rgba(148, 163, 184, 0.10);
+
+        }
+
+
+        .learning-item strong {
+
+            display: block;
+
+            margin-bottom: 7px;
+
+            color: #f8fafc;
+
+            font-size: 0.95rem;
+
+        }
+
+
+        .learning-item span {
+
+            color: #94a3b8;
+
+            font-size: 0.83rem;
+
+            line-height: 1.6;
+
+        }
+
+
+        /* =====================================================
+           SKILL PHILOSOPHY
+           ===================================================== */
+
+        .skills-philosophy {
+
+            padding: 50px 35px;
+
+            text-align: center;
+
+            border-radius: 22px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(22, 35, 56, 0.96),
+                    rgba(17, 28, 46, 0.96)
+                );
+
+            border:
+                1px solid rgba(96, 165, 250, 0.14);
+
+        }
+
+
+        .skills-philosophy h2 {
+
+            margin: 0 0 18px;
+
+            font-size: 1.8rem;
+
+        }
+
+
+        .skills-philosophy p {
+
+            max-width: 720px;
+
+            margin: auto;
+
+            color: #cbd5e1;
+
+            line-height: 1.8;
+
+        }
+
+
+        .skills-philosophy strong {
+
+            color: #60a5fa;
+
+        }
+
+
+        /* =====================================================
+           BUTTONS
+           ===================================================== */
+
+        .skills-actions {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 14px;
+
+            flex-wrap: wrap;
+
+            margin-top: 30px;
+
+        }
+
+
+        .skills-btn {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 13px 22px;
+
+            border-radius: 10px;
+
+            text-decoration: none;
+
+            font-size: 0.9rem;
+
+            font-weight: 700;
+
+            transition: 0.3s ease;
+
+        }
+
+
+        .skills-btn.primary {
+
+            color: #ffffff;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #2563eb,
+                    #0891b2
+                );
+
+            box-shadow:
+                0 10px 25px rgba(37, 99, 235, 0.20);
+
+        }
+
+
+        .skills-btn.primary:hover {
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 15px 35px rgba(37, 99, 235, 0.30);
+
+        }
+
+
+        .skills-btn.secondary {
+
+            color: #cbd5e1;
+
+            background:
+                rgba(255, 255, 255, 0.04);
+
+            border:
+                1px solid rgba(148, 163, 184, 0.15);
+
+        }
+
+
+        .skills-btn.secondary:hover {
+
+            color: #ffffff;
+
+            border-color: #60a5fa;
+
+            transform: translateY(-3px);
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+           ===================================================== */
+
+        @media (max-width: 850px) {
+
+            .skills-page {
+
+                padding: 100px 6% 60px;
+
+            }
+
+
+            .skills-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .progress-list {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .learning-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .skills-hero h1 {
+
+                font-size: 3.2rem;
+
+            }
+
+
+            .skill-card,
+            .proficiency-card {
+
+                padding: 25px;
+
+            }
+
+        }
+
+
+        @media (max-width: 500px) {
+
+            .skills-hero h1 {
+
+                font-size: 2.7rem;
+
+            }
+
+
+            .skills-back {
+
+                left: 6%;
+
+            }
+
+
+            .skills-philosophy {
+
+                padding: 35px 22px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <main class="skills-page">
+
+
+        <!-- BACK -->
+
+        <a href="index.html" class="skills-back">
+            ← Back to Home
+        </a>
+
+
+
+        <!-- =================================================
+             HERO
+             ================================================= -->
+
+        <section class="skills-hero">
+
+            <span class="skills-label">
+                Technical Skills
+            </span>
+
+
+            <h1>
+                Skills I'm building
+                <span>through practice.</span>
+            </h1>
+
+
+            <p>
+                My skill set is growing through a combination of
+                structured learning, DSA practice, certifications,
+                and practical projects. Rather than trying to learn
+                everything at once, I focus on developing strong
+                fundamentals and applying them through real work.
+            </p>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SKILLS
+             ================================================= -->
+
+        <section class="skills-content">
+
+
+            <div class="skills-grid">
+
+
+                <!-- PROGRAMMING -->
+
+                <div class="skill-card">
+
+                    <span class="skill-number">
+                        01 — PROGRAMMING
+                    </span>
+
+
+                    <h2>
+                        Programming Languages
+                    </h2>
+
+
+                    <p>
+                        Building programming fundamentals across
+                        multiple languages while currently focusing
+                        primarily on Java for Data Structures &
+                        Algorithms.
+                    </p>
+
+
+                    <div class="skill-tags">
+
+                        <span class="skill-tag">
+                            Java
+                        </span>
+
+                        <span class="skill-tag">
+                            Python
+                        </span>
+
+                        <span class="skill-tag">
+                            C
+                        </span>
+
+                        <span class="skill-tag">
+                            JavaScript
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DSA -->
+
+                <div class="skill-card">
+
+                    <span class="skill-number">
+                        02 — PROBLEM SOLVING
+                    </span>
+
+
+                    <h2>
+                        Data Structures & Algorithms
+                    </h2>
+
+
+                    <p>
+                        Developing algorithmic thinking through
+                        pattern-based problem solving and
+                        consistent LeetCode practice.
+                    </p>
+
+
+                    <div class="skill-tags">
+
+                        <span class="skill-tag">
+                            Arrays
+                        </span>
+
+                        <span class="skill-tag">
+                            Two Pointers
+                        </span>
+
+                        <span class="skill-tag">
+                            Prefix Sum
+                        </span>
+
+                        <span class="skill-tag">
+                            Array Traversal
+                        </span>
+
+                        <span class="skill-tag">
+                            Greedy
+                        </span>
+
+                        <span class="skill-tag">
+                            In-place Modification
+                        </span>
+
+                        <span class="skill-tag">
+                            HashMap
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- WEB DEVELOPMENT -->
+
+                <div class="skill-card">
+
+                    <span class="skill-number">
+                        03 — DEVELOPMENT
+                    </span>
+
+
+                    <h2>
+                        Web Development
+                    </h2>
+
+
+                    <p>
+                        Creating responsive and user-focused
+                        interfaces while learning how frontend
+                        technologies work together to build
+                        practical web applications.
+                    </p>
+
+
+                    <div class="skill-tags">
+
+                        <span class="skill-tag">
+                            HTML5
+                        </span>
+
+                        <span class="skill-tag">
+                            CSS3
+                        </span>
+
+                        <span class="skill-tag">
+                            JavaScript
+                        </span>
+
+                        <span class="skill-tag">
+                            Responsive Design
+                        </span>
+
+                        <span class="skill-tag">
+                            UI/UX
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TOOLS -->
+
+                <div class="skill-card">
+
+                    <span class="skill-number">
+                        04 — WORKFLOW
+                    </span>
+
+
+                    <h2>
+                        Tools & Development Workflow
+                    </h2>
+
+
+                    <p>
+                        Using development tools to write,
+                        organize, test, document and maintain
+                        my projects and coding practice.
+                    </p>
+
+
+                    <div class="skill-tags">
+
+                        <span class="skill-tag">
+                            Git
+                        </span>
+
+                        <span class="skill-tag">
+                            GitHub
+                        </span>
+
+                        <span class="skill-tag">
+                            VS Code
+                        </span>
+
+                        <span class="skill-tag">
+                            LeetCode
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- IOT -->
+
+                <div class="skill-card">
+
+                    <span class="skill-number">
+                        05 — TECHNOLOGY
+                    </span>
+
+
+                    <h2>
+                        Internet of Things
+                    </h2>
+
+
+                    <p>
+                        Gained introductory exposure to IoT concepts
+                        through the Student Development Program on
+                        Internet of Things conducted by E & ICT
+                        Academy, IIT Kanpur.
+                    </p>
+
+
+                    <div class="skill-tags">
+
+                        <span class="skill-tag">
+                            IoT
+                        </span>
+
+                        <span class="skill-tag">
+                            Sensors
+                        </span>
+
+                        <span class="skill-tag">
+                            Embedded Systems
+                        </span>
+
+                        <span class="skill-tag">
+                            IoT Applications
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SOFTWARE -->
+
+                <div class="skill-card">
+
+                    <span class="skill-number">
+                        06 — CORE
+                    </span>
+
+
+                    <h2>
+                        Software Development
+                    </h2>
+
+
+                    <p>
+                        Learning to approach software development
+                        through structured problem solving, clean
+                        code, version control and practical project
+                        development.
+                    </p>
+
+
+                    <div class="skill-tags">
+
+                        <span class="skill-tag">
+                            Problem Solving
+                        </span>
+
+                        <span class="skill-tag">
+                            Software Development
+                        </span>
+
+                        <span class="skill-tag">
+                            Project Management
+                        </span>
+
+                        <span class="skill-tag">
+                            Version Control
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 CURRENT DEVELOPMENT
+                 ================================================= -->
+
+            <div class="proficiency-card">
+
+                <h2>
+                    Current <span style="color:#60a5fa;">
+                        Development Focus
+                    </span>
+                </h2>
+
+
+                <p>
+                    These represent the areas where I'm currently
+                    investing the most time and practice. They are
+                    not meant to represent expert-level proficiency;
+                    they reflect the technologies and concepts I'm
+                    actively developing.
+                </p>
+
+
+                <div class="progress-list">
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-header">
+
+                            <span class="progress-name">
+                                Java + DSA
+                            </span>
+
+                            <span class="progress-status">
+                                Active
+                            </span>
+
+                        </div>
+
+                        <div class="progress-bar">
+
+                            <div
+                                class="progress-fill"
+                                style="width: 78%;"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-header">
+
+                            <span class="progress-name">
+                                HTML & CSS
+                            </span>
+
+                            <span class="progress-status">
+                                Active
+                            </span>
+
+                        </div>
+
+                        <div class="progress-bar">
+
+                            <div
+                                class="progress-fill"
+                                style="width: 82%;"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-header">
+
+                            <span class="progress-name">
+                                JavaScript
+                            </span>
+
+                            <span class="progress-status">
+                                Learning
+                            </span>
+
+                        </div>
+
+                        <div class="progress-bar">
+
+                            <div
+                                class="progress-fill"
+                                style="width: 55%;"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-header">
+
+                            <span class="progress-name">
+                                Git & GitHub
+                            </span>
+
+                            <span class="progress-status">
+                                Active
+                            </span>
+
+                        </div>
+
+                        <div class="progress-bar">
+
+                            <div
+                                class="progress-fill"
+                                style="width: 65%;"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 CURRENTLY LEARNING
+                 ================================================= -->
+
+            <div class="learning-card">
+
+                <h2>
+                    What I'm Learning Next
+                </h2>
+
+
+                <p>
+                    My goal is to gradually move from individual
+                    concepts toward stronger software development
+                    skills. The next stage of my learning will focus
+                    on expanding DSA knowledge, strengthening
+                    Java development and building more complete
+                    projects.
+                </p>
+
+
+                <div class="learning-grid">
+
+
+                    <div class="learning-item">
+
+                        <strong>
+                            Advanced DSA
+                        </strong>
+
+                        <span>
+                            Moving beyond basic array patterns
+                            toward more advanced data structures
+                            and algorithms.
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="learning-item">
+
+                        <strong>
+                            Backend Development
+                        </strong>
+
+                        <span>
+                            Learning how frontend applications
+                            connect with databases, APIs and
+                            backend services.
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="learning-item">
+
+                        <strong>
+                            Database Concepts
+                        </strong>
+
+                        <span>
+                            Strengthening knowledge of databases,
+                            SQL and data management.
+                        </span>
+
+                    </div>
+
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 PHILOSOPHY
+                 ================================================= -->
+
+            <div class="skills-philosophy">
+
+                <h2>
+                    Skills Are Built, Not Collected.
+                </h2>
+
+
+                <p>
+                    I believe a technology becomes a real skill
+                    only when I can use it to solve a problem.
+                    That's why my approach is simple:
+                    <strong>learn → practice → build → improve.</strong>
+                    Every project and every problem I solve is part
+                    of that process.
+                </p>
+
+
+                <div class="skills-actions">
+
+                    <a
+                        href="about.html"
+                        class="skills-btn secondary"
+                    >
+                        More About Me
+                    </a>
+
+
+                    <a
+                        href="index.html#dsa"
+                        class="skills-btn primary"
+                    >
+                        Explore My DSA Journey →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+</body>
+
+</html>

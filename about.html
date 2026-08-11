@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>About | Vansh Choudhary</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <style>
+
+        /* =====================================================
+           ABOUT PAGE
+           ===================================================== */
+
+        .about-page {
+
+            min-height: 100vh;
+
+            padding: 110px 7% 80px;
+
+            background:
+                radial-gradient(
+                    circle at 10% 15%,
+                    rgba(37, 99, 235, 0.14),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 90% 80%,
+                    rgba(8, 145, 178, 0.10),
+                    transparent 30%
+                ),
+
+                #0b1120;
+
+            color: #f8fafc;
+
+        }
+
+
+        /* =====================================================
+           BACK BUTTON
+           ===================================================== */
+
+        .about-back {
+
+            position: absolute;
+
+            top: 28px;
+            left: 7%;
+
+            color: #94a3b8;
+
+            text-decoration: none;
+
+            font-size: 0.9rem;
+
+            font-weight: 600;
+
+            transition: 0.3s ease;
+
+        }
+
+
+        .about-back:hover {
+
+            color: #60a5fa;
+
+            transform: translateX(-4px);
+
+        }
+
+
+        /* =====================================================
+           HERO
+           ===================================================== */
+
+        .about-hero {
+
+            max-width: 1100px;
+
+            margin: 0 auto 70px;
+
+        }
+
+
+        .about-label {
+
+            display: inline-block;
+
+            padding: 7px 14px;
+
+            margin-bottom: 20px;
+
+            border-radius: 30px;
+
+            background:
+                rgba(96, 165, 250, 0.10);
+
+            border:
+                1px solid rgba(96, 165, 250, 0.20);
+
+            color: #60a5fa;
+
+            font-size: 0.82rem;
+
+            font-weight: 700;
+
+            letter-spacing: 0.08em;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .about-hero h1 {
+
+            max-width: 850px;
+
+            margin: 0;
+
+            font-size: clamp(3rem, 7vw, 5.5rem);
+
+            line-height: 1.02;
+
+            letter-spacing: -0.055em;
+
+            color: #f8fafc;
+
+        }
+
+
+        .about-hero h1 span {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #60a5fa,
+                    #22d3ee
+                );
+
+            -webkit-background-clip: text;
+
+            background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+        }
+
+
+        .about-hero p {
+
+            max-width: 760px;
+
+            margin-top: 28px;
+
+            color: #cbd5e1;
+
+            font-size: 1.1rem;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =====================================================
+           MAIN CONTENT
+           ===================================================== */
+
+        .about-content {
+
+            max-width: 1100px;
+
+            margin: auto;
+
+        }
+
+
+        .about-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1.35fr
+                0.65fr;
+
+            gap: 30px;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        /* =====================================================
+           CONTENT CARDS
+           ===================================================== */
+
+        .about-card {
+
+            padding: 32px;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(22, 35, 56, 0.96),
+                    rgba(17, 28, 46, 0.96)
+                );
+
+            border:
+                1px solid rgba(96, 165, 250, 0.14);
+
+            box-shadow:
+                0 20px 60px rgba(0, 0, 0, 0.20);
+
+            transition: 0.3s ease;
+
+        }
+
+
+        .about-card:hover {
+
+            transform: translateY(-4px);
+
+            border-color:
+                rgba(96, 165, 250, 0.28);
+
+        }
+
+
+        .about-card h2 {
+
+            margin-top: 0;
+
+            margin-bottom: 18px;
+
+            font-size: 1.45rem;
+
+            color: #f8fafc;
+
+        }
+
+
+        .about-card h2 span {
+
+            color: #60a5fa;
+
+        }
+
+
+        .about-card p {
+
+            margin-bottom: 16px;
+
+            color: #cbd5e1;
+
+            font-size: 0.98rem;
+
+            line-height: 1.8;
+
+        }
+
+
+        .about-card p:last-child {
+
+            margin-bottom: 0;
+
+        }
+
+
+        /* =====================================================
+           QUICK INFO
+           ===================================================== */
+
+        .info-list {
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 16px;
+
+        }
+
+
+        .info-item {
+
+            padding-bottom: 16px;
+
+            border-bottom:
+                1px solid rgba(148, 163, 184, 0.10);
+
+        }
+
+
+        .info-item:last-child {
+
+            padding-bottom: 0;
+
+            border-bottom: none;
+
+        }
+
+
+        .info-label {
+
+            display: block;
+
+            margin-bottom: 5px;
+
+            color: #64748b;
+
+            font-size: 0.78rem;
+
+            font-weight: 700;
+
+            text-transform: uppercase;
+
+            letter-spacing: 0.08em;
+
+        }
+
+
+        .info-value {
+
+            color: #e2e8f0;
+
+            font-size: 0.95rem;
+
+            font-weight: 600;
+
+        }
+
+
+        /* =====================================================
+           JOURNEY SECTION
+           ===================================================== */
+
+        .journey-card {
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .journey {
+
+            position: relative;
+
+            margin-top: 30px;
+
+            padding-left: 30px;
+
+        }
+
+
+        .journey::before {
+
+            content: "";
+
+            position: absolute;
+
+            left: 5px;
+
+            top: 5px;
+
+            bottom: 5px;
+
+            width: 1px;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    #3b82f6,
+                    rgba(34, 211, 238, 0.15)
+                );
+
+        }
+
+
+        .journey-item {
+
+            position: relative;
+
+            margin-bottom: 32px;
+
+        }
+
+
+        .journey-item:last-child {
+
+            margin-bottom: 0;
+
+        }
+
+
+        .journey-dot {
+
+            position: absolute;
+
+            left: -30px;
+
+            top: 5px;
+
+            width: 11px;
+
+            height: 11px;
+
+            border-radius: 50%;
+
+            background: #60a5fa;
+
+            box-shadow:
+                0 0 0 5px rgba(96, 165, 250, 0.10);
+
+        }
+
+
+        .journey-item h3 {
+
+            margin: 0 0 7px;
+
+            color: #f8fafc;
+
+            font-size: 1.05rem;
+
+        }
+
+
+        .journey-item span {
+
+            display: block;
+
+            margin-bottom: 8px;
+
+            color: #60a5fa;
+
+            font-size: 0.82rem;
+
+            font-weight: 700;
+
+        }
+
+
+        .journey-item p {
+
+            margin: 0;
+
+            color: #94a3b8;
+
+            line-height: 1.7;
+
+            font-size: 0.94rem;
+
+        }
+
+
+        /* =====================================================
+           FOCUS AREAS
+           ===================================================== */
+
+        .focus-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 18px;
+
+            margin-top: 25px;
+
+        }
+
+
+        .focus-item {
+
+            padding: 24px;
+
+            border-radius: 16px;
+
+            background:
+                rgba(255, 255, 255, 0.035);
+
+            border:
+                1px solid rgba(148, 163, 184, 0.10);
+
+            transition: 0.3s ease;
+
+        }
+
+
+        .focus-item:hover {
+
+            background:
+                rgba(96, 165, 250, 0.06);
+
+            border-color:
+                rgba(96, 165, 250, 0.20);
+
+            transform: translateY(-3px);
+
+        }
+
+
+        .focus-number {
+
+            display: block;
+
+            margin-bottom: 15px;
+
+            color: #60a5fa;
+
+            font-size: 0.8rem;
+
+            font-weight: 800;
+
+        }
+
+
+        .focus-item h3 {
+
+            margin: 0 0 10px;
+
+            color: #f1f5f9;
+
+            font-size: 1rem;
+
+        }
+
+
+        .focus-item p {
+
+            margin: 0;
+
+            color: #94a3b8;
+
+            font-size: 0.88rem;
+
+            line-height: 1.65;
+
+        }
+
+
+        /* =====================================================
+           PHILOSOPHY
+           ===================================================== */
+
+        .philosophy {
+
+            text-align: center;
+
+            padding: 55px 35px;
+
+            border-radius: 22px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(37, 99, 235, 0.10),
+                    rgba(8, 145, 178, 0.06)
+                );
+
+            border:
+                1px solid rgba(96, 165, 250, 0.15);
+
+        }
+
+
+        .philosophy h2 {
+
+            margin: 0 0 18px;
+
+            color: #f8fafc;
+
+            font-size: 1.8rem;
+
+        }
+
+
+        .philosophy p {
+
+            max-width: 700px;
+
+            margin: auto;
+
+            color: #cbd5e1;
+
+            line-height: 1.8;
+
+        }
+
+
+        .philosophy strong {
+
+            color: #60a5fa;
+
+        }
+
+
+        /* =====================================================
+           BOTTOM CTA
+           ===================================================== */
+
+        .about-cta {
+
+            margin-top: 35px;
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 15px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+        .about-btn {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 13px 22px;
+
+            border-radius: 10px;
+
+            text-decoration: none;
+
+            font-size: 0.9rem;
+
+            font-weight: 700;
+
+            transition: 0.3s ease;
+
+        }
+
+
+        .about-btn.primary {
+
+            color: #ffffff;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #2563eb,
+                    #0891b2
+                );
+
+            box-shadow:
+                0 10px 25px rgba(37, 99, 235, 0.20);
+
+        }
+
+
+        .about-btn.primary:hover {
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 15px 35px rgba(37, 99, 235, 0.30);
+
+        }
+
+
+        .about-btn.secondary {
+
+            color: #cbd5e1;
+
+            background:
+                rgba(255, 255, 255, 0.04);
+
+            border:
+                1px solid rgba(148, 163, 184, 0.15);
+
+        }
+
+
+        .about-btn.secondary:hover {
+
+            color: #ffffff;
+
+            border-color: #60a5fa;
+
+            transform: translateY(-3px);
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+           ===================================================== */
+
+        @media (max-width: 850px) {
+
+            .about-page {
+
+                padding: 100px 6% 60px;
+
+            }
+
+
+            .about-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .focus-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .about-hero h1 {
+
+                font-size: 3.2rem;
+
+            }
+
+
+            .about-hero p {
+
+                font-size: 1rem;
+
+            }
+
+
+            .about-card {
+
+                padding: 25px;
+
+            }
+
+        }
+
+
+        @media (max-width: 500px) {
+
+            .about-hero h1 {
+
+                font-size: 2.7rem;
+
+            }
+
+
+            .about-back {
+
+                left: 6%;
+
+            }
+
+
+            .philosophy {
+
+                padding: 35px 22px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <main class="about-page">
+
+
+        <!-- BACK TO HOME -->
+
+        <a href="index.html" class="about-back">
+            ← Back to Home
+        </a>
+
+
+        <!-- =================================================
+             HERO
+             ================================================= -->
+
+        <section class="about-hero">
+
+            <span class="about-label">
+                About Me
+            </span>
+
+
+            <h1>
+                Building skills.
+                <span>Solving problems.</span>
+                Creating useful things.
+            </h1>
+
+
+            <p>
+                I'm Vansh Choudhary, a BCA student and aspiring
+                software developer focused on building strong
+                programming fundamentals, developing practical
+                projects, and becoming a better problem solver
+                through consistent learning.
+            </p>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MAIN CONTENT
+             ================================================= -->
+
+        <section class="about-content">
+
+
+            <div class="about-grid">
+
+
+                <!-- WHO I AM -->
+
+                <div class="about-card">
+
+                    <h2>
+                        Who <span>I Am</span>
+                    </h2>
+
+
+                    <p>
+                        I'm currently pursuing my Bachelor of
+                        Computer Applications at IMS Ghaziabad.
+                        My journey in technology is centered around
+                        learning the fundamentals properly and
+                        gradually turning that knowledge into
+                        practical applications.
+                    </p>
+
+
+                    <p>
+                        At the moment, Java and Data Structures &
+                        Algorithms are an important part of my
+                        learning journey. I'm practicing problems
+                        systematically and focusing on understanding
+                        the pattern behind a solution rather than
+                        simply memorizing code.
+                    </p>
+
+
+                    <p>
+                        My current DSA practice includes array
+                        traversal, prefix sum, two-pointer techniques,
+                        read-write pointers, in-place manipulation,
+                        greedy approaches, and other fundamental
+                        problem-solving patterns.
+                    </p>
+
+
+                    <p>
+                        Alongside DSA, I'm developing my web
+                        development skills by building responsive
+                        interfaces using HTML, CSS and JavaScript.
+                        Building projects helps me understand how
+                        programming concepts can be transformed into
+                        something practical and useful.
+                    </p>
+
+                </div>
+
+
+
+                <!-- QUICK INFORMATION -->
+
+                <div class="about-card">
+
+                    <h2>
+                        Quick <span>Overview</span>
+                    </h2>
+
+
+                    <div class="info-list">
+
+
+                        <div class="info-item">
+
+                            <span class="info-label">
+                                Education
+                            </span>
+
+                            <span class="info-value">
+                                Bachelor of Computer Applications
+                            </span>
+
+                        </div>
+
+
+                        <div class="info-item">
+
+                            <span class="info-label">
+                                Institution
+                            </span>
+
+                            <span class="info-value">
+                                IMS Ghaziabad
+                            </span>
+
+                        </div>
+
+
+                        <div class="info-item">
+
+                            <span class="info-label">
+                                Primary Language
+                            </span>
+
+                            <span class="info-value">
+                                Java
+                            </span>
+
+                        </div>
+
+
+                        <div class="info-item">
+
+                            <span class="info-label">
+                                Current Focus
+                            </span>
+
+                            <span class="info-value">
+                                DSA & Web Development
+                            </span>
+
+                        </div>
+
+
+                        <div class="info-item">
+
+                            <span class="info-label">
+                                DSA Approach
+                            </span>
+
+                            <span class="info-value">
+                                Pattern-Based Learning
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 LEARNING JOURNEY
+                 ================================================= -->
+
+            <div class="about-card journey-card">
+
+                <h2>
+                    My Learning <span>Journey</span>
+                </h2>
+
+
+                <p>
+                    I'm following a simple philosophy:
+                    understand the fundamentals, practice them,
+                    build with them, and improve continuously.
+                </p>
+
+
+                <div class="journey">
+
+
+                    <div class="journey-item">
+
+                        <div class="journey-dot"></div>
+
+                        <span>
+                            FOUNDATION
+                        </span>
+
+                        <h3>
+                            Building Programming Fundamentals
+                        </h3>
+
+                        <p>
+                            Started strengthening my programming
+                            foundation through languages such as
+                            Python, C and Java while learning
+                            fundamental programming concepts and
+                            problem-solving techniques.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="journey-item">
+
+                        <div class="journey-dot"></div>
+
+                        <span>
+                            CURRENT FOCUS
+                        </span>
+
+                        <h3>
+                            Java + Data Structures & Algorithms
+                        </h3>
+
+                        <p>
+                            Currently focusing heavily on Java-based
+                            DSA. I'm solving problems from basic
+                            arrays toward pattern-based problems,
+                            with particular attention to understanding
+                            the reasoning behind each approach.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="journey-item">
+
+                        <div class="journey-dot"></div>
+
+                        <span>
+                            BUILDING
+                        </span>
+
+                        <h3>
+                            Practical Web Development
+                        </h3>
+
+                        <p>
+                            Alongside DSA, I'm building web projects
+                            to gain practical development experience.
+                            My projects include LifeLink, an emergency
+                            blood and plasma donor network concept,
+                            and Happy Tails, a pet adoption website.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="journey-item">
+
+                        <div class="journey-dot"></div>
+
+                        <span>
+                            NEXT STEP
+                        </span>
+
+                        <h3>
+                            Becoming a Stronger Software Developer
+                        </h3>
+
+                        <p>
+                            My long-term objective is to combine
+                            strong problem-solving ability with
+                            practical software development skills
+                            and eventually build reliable,
+                            scalable and useful software.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 CURRENT FOCUS
+                 ================================================= -->
+
+            <div class="about-card">
+
+                <h2>
+                    What I'm <span>Focusing On</span>
+                </h2>
+
+
+                <div class="focus-grid">
+
+
+                    <div class="focus-item">
+
+                        <span class="focus-number">
+                            01
+                        </span>
+
+                        <h3>
+                            Data Structures & Algorithms
+                        </h3>
+
+                        <p>
+                            Developing algorithmic thinking through
+                            structured practice and understanding
+                            reusable problem-solving patterns.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="focus-item">
+
+                        <span class="focus-number">
+                            02
+                        </span>
+
+                        <h3>
+                            Java
+                        </h3>
+
+                        <p>
+                            Strengthening Java fundamentals while
+                            using the language to implement DSA
+                            solutions and improve coding ability.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="focus-item">
+
+                        <span class="focus-number">
+                            03
+                        </span>
+
+                        <h3>
+                            Web Development
+                        </h3>
+
+                        <p>
+                            Building responsive and user-focused
+                            websites while improving my understanding
+                            of frontend development.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="focus-item">
+
+                        <span class="focus-number">
+                            04
+                        </span>
+
+                        <h3>
+                            Problem Solving
+                        </h3>
+
+                        <p>
+                            Learning to break complex problems into
+                            smaller steps and identify the right
+                            approach before writing code.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="focus-item">
+
+                        <span class="focus-number">
+                            05
+                        </span>
+
+                        <h3>
+                            Projects
+                        </h3>
+
+                        <p>
+                            Turning what I learn into practical
+                            projects that help me understand how
+                            software works beyond individual
+                            coding problems.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="focus-item">
+
+                        <span class="focus-number">
+                            06
+                        </span>
+
+                        <h3>
+                            Continuous Learning
+                        </h3>
+
+                        <p>
+                            Consistently improving my technical
+                            knowledge through courses, certifications,
+                            projects, coding practice and experimentation.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 LEARNING PHILOSOPHY
+                 ================================================= -->
+
+            <div class="philosophy">
+
+                <h2>
+                    How I Approach Learning
+                </h2>
+
+
+                <p>
+                    I don't want to simply collect solutions or
+                    technologies. I want to understand
+                    <strong>why</strong> something works,
+                    <strong>how</strong> it can be improved, and
+                    <strong>where</strong> it can be applied.
+                    Every problem I solve and every project I build
+                    is another step toward becoming a better
+                    software developer.
+                </p>
+
+
+                <div class="about-cta">
+
+                    <a
+                        href="index.html#dsa"
+                        class="about-btn primary"
+                    >
+                        Explore My DSA Journey →
+                    </a>
+
+
+                    <a
+                        href="contact.html"
+                        class="about-btn secondary"
+                    >
+                        Let's Connect
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+</body>
+
+</html>

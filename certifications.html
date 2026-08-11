@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Certifications | Vansh Choudhary</title>
+
+    <meta name="description"
+          content="Certifications and learning achievements of Vansh Choudhary in programming, web development, problem solving and IoT.">
+
+    <style>
+
+        /* =========================================================
+           GLOBAL
+        ========================================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Inter, Arial, Helvetica, sans-serif;
+            background:
+                radial-gradient(circle at 10% 10%, rgba(59,130,246,0.10), transparent 30%),
+                radial-gradient(circle at 90% 20%, rgba(139,92,246,0.09), transparent 30%),
+                #07111f;
+            color: #e8eef7;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* =========================================================
+           NAVBAR
+        ========================================================= */
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            width: 100%;
+
+            background: rgba(7,17,31,0.82);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: auto;
+
+            padding: 18px 25px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: #60a5fa;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            padding: 9px 14px;
+
+            color: #aebbd0;
+            font-size: 14px;
+            font-weight: 600;
+
+            border-radius: 9px;
+
+            transition: 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+            background: rgba(255,255,255,0.07);
+        }
+
+        .nav-links .active {
+            color: #ffffff;
+            background: rgba(59,130,246,0.15);
+        }
+
+        /* =========================================================
+           HERO
+        ========================================================= */
+
+        .hero {
+            max-width: 1200px;
+            margin: auto;
+
+            padding: 100px 25px 70px;
+
+            text-align: center;
+        }
+
+        .hero-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+
+            padding: 7px 13px;
+
+            border: 1px solid rgba(96,165,250,0.25);
+            border-radius: 50px;
+
+            background: rgba(59,130,246,0.08);
+
+            color: #7db4ff;
+
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        .hero h1 {
+            margin-top: 22px;
+
+            font-size: clamp(42px, 7vw, 76px);
+            line-height: 1.05;
+            letter-spacing: -3px;
+
+            color: #f8fafc;
+        }
+
+        .hero h1 span {
+            color: #60a5fa;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 25px auto 0;
+
+            color: #9aaac0;
+            font-size: 17px;
+        }
+
+        .hero-actions {
+            margin-top: 30px;
+
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 12px 20px;
+
+            border-radius: 10px;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .btn-primary {
+            background: #3b82f6;
+            color: white;
+
+            box-shadow: 0 10px 30px rgba(59,130,246,0.18);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            background: #2563eb;
+        }
+
+        .btn-secondary {
+            border: 1px solid rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.04);
+            color: #dbe6f5;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            background: rgba(255,255,255,0.08);
+        }
+
+        /* =========================================================
+           STATS
+        ========================================================= */
+
+        .stats {
+            max-width: 1100px;
+            margin: 0 auto 80px;
+
+            padding: 0 25px;
+
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .stat {
+            padding: 25px;
+
+            background: rgba(255,255,255,0.035);
+            border: 1px solid rgba(255,255,255,0.08);
+
+            border-radius: 16px;
+
+            text-align: center;
+
+            transition: 0.3s ease;
+        }
+
+        .stat:hover {
+            transform: translateY(-4px);
+            border-color: rgba(96,165,250,0.3);
+            background: rgba(255,255,255,0.055);
+        }
+
+        .stat-number {
+            display: block;
+
+            font-size: 32px;
+            font-weight: 800;
+
+            color: #ffffff;
+        }
+
+        .stat-label {
+            display: block;
+
+            margin-top: 4px;
+
+            font-size: 12px;
+            color: #8798af;
+
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* =========================================================
+           SECTION
+        ========================================================= */
+
+        .section {
+            max-width: 1200px;
+            margin: auto;
+
+            padding: 0 25px 100px;
+        }
+
+        .section-header {
+            margin-bottom: 35px;
+        }
+
+        .section-number {
+            display: block;
+
+            margin-bottom: 8px;
+
+            color: #60a5fa;
+
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .section-title {
+            font-size: 36px;
+            letter-spacing: -1.5px;
+            color: #f8fafc;
+        }
+
+        .section-description {
+            max-width: 650px;
+
+            margin-top: 10px;
+
+            color: #8fa0b7;
+        }
+
+        /* =========================================================
+           CERTIFICATE GRID
+        ========================================================= */
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .certificate {
+            position: relative;
+
+            padding: 30px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,255,255,0.065),
+                    rgba(255,255,255,0.025)
+                );
+
+            border: 1px solid rgba(255,255,255,0.09);
+
+            border-radius: 20px;
+
+            overflow: hidden;
+
+            transition:
+                transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+        }
+
+        .certificate::before {
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 2px;
+
+            background: linear-gradient(
+                90deg,
+                #3b82f6,
+                #8b5cf6
+            );
+
+            opacity: 0.8;
+        }
+
+        .certificate:hover {
+            transform: translateY(-7px);
+
+            border-color: rgba(96,165,250,0.28);
+
+            box-shadow:
+                0 20px 50px rgba(0,0,0,0.25),
+                0 0 35px rgba(59,130,246,0.06);
+        }
+
+        .cert-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+
+            gap: 15px;
+        }
+
+        .cert-icon {
+            width: 48px;
+            height: 48px;
+
+            flex-shrink: 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 12px;
+
+            background: rgba(59,130,246,0.10);
+
+            border: 1px solid rgba(96,165,250,0.15);
+
+            font-size: 22px;
+        }
+
+        .cert-date {
+            padding: 6px 10px;
+
+            border-radius: 7px;
+
+            background: rgba(255,255,255,0.05);
+
+            color: #91a3ba;
+
+            font-size: 11px;
+            font-weight: 700;
+
+            white-space: nowrap;
+        }
+
+        .cert-title {
+            margin-top: 22px;
+
+            font-size: 20px;
+            line-height: 1.35;
+
+            color: #f1f5f9;
+        }
+
+        .cert-issuer {
+            margin-top: 8px;
+
+            color: #60a5fa;
+
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .cert-description {
+            margin-top: 15px;
+
+            color: #94a5ba;
+
+            font-size: 14px;
+            line-height: 1.75;
+        }
+
+        .skills {
+            margin-top: 20px;
+
+            display: flex;
+            gap: 7px;
+            flex-wrap: wrap;
+        }
+
+        .skill {
+            padding: 6px 10px;
+
+            border-radius: 7px;
+
+            background: rgba(255,255,255,0.045);
+            border: 1px solid rgba(255,255,255,0.07);
+
+            color: #aebed2;
+
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .credential {
+            margin-top: 20px;
+            padding-top: 17px;
+
+            border-top: 1px solid rgba(255,255,255,0.07);
+
+            color: #71839b;
+
+            font-size: 11px;
+
+            word-break: break-word;
+        }
+
+        .credential strong {
+            color: #9cafc4;
+        }
+
+        .cert-footer {
+            margin-top: 22px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 15px;
+        }
+
+        .verified {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+
+            color: #86efac;
+
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .verify-btn {
+            padding: 8px 13px;
+
+            border: 1px solid rgba(96,165,250,0.2);
+            border-radius: 8px;
+
+            background: rgba(59,130,246,0.08);
+
+            color: #8fc1ff;
+
+            font-size: 11px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .verify-btn:hover {
+            background: rgba(59,130,246,0.18);
+            color: #ffffff;
+        }
+
+        /* =========================================================
+           LEARNING PHILOSOPHY
+        ========================================================= */
+
+        .philosophy {
+            margin-top: 20px;
+
+            padding: 45px;
+
+            border-radius: 22px;
+
+            background:
+                radial-gradient(
+                    circle at top right,
+                    rgba(59,130,246,0.12),
+                    transparent 45%
+                ),
+                rgba(255,255,255,0.035);
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            text-align: center;
+        }
+
+        .philosophy-label {
+            color: #60a5fa;
+
+            font-size: 11px;
+            font-weight: 800;
+
+            letter-spacing: 2px;
+        }
+
+        .philosophy h2 {
+            margin-top: 15px;
+
+            font-size: 30px;
+
+            color: #f8fafc;
+        }
+
+        .philosophy p {
+            max-width: 650px;
+
+            margin: 12px auto 0;
+
+            color: #91a2b8;
+        }
+
+        .quote {
+            margin-top: 25px;
+
+            color: #dce8f8;
+
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        footer {
+            padding: 35px 25px;
+
+            border-top: 1px solid rgba(255,255,255,0.07);
+
+            text-align: center;
+
+            color: #65778e;
+
+            font-size: 13px;
+        }
+
+        footer strong {
+            color: #aebed2;
+        }
+
+        /* =========================================================
+           RESPONSIVE
+        ========================================================= */
+
+        @media (max-width: 900px) {
+
+            .nav-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .cert-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .nav-container {
+                padding: 15px;
+            }
+
+            .nav-links {
+                gap: 2px;
+            }
+
+            .nav-links a {
+                padding: 7px 9px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 70px 20px 50px;
+            }
+
+            .hero h1 {
+                letter-spacing: -2px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .stats {
+                grid-template-columns: 1fr 1fr;
+                padding: 0 20px;
+            }
+
+            .stat {
+                padding: 18px 10px;
+            }
+
+            .stat-number {
+                font-size: 25px;
+            }
+
+            .section {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+
+            .certificate {
+                padding: 23px;
+            }
+
+            .cert-title {
+                font-size: 18px;
+            }
+
+            .cert-top {
+                align-items: center;
+            }
+
+            .cert-date {
+                font-size: 10px;
+            }
+
+            .philosophy {
+                padding: 30px 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
+
+<nav class="navbar">
+
+    <div class="nav-container">
+
+        <a href="index.html" class="logo">
+            Vansh<span>.</span>
+        </a>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="skills.html">Skills</a>
+            </li>
+
+            <li>
+                <a href="dsa.html">DSA</a>
+            </li>
+
+            <li>
+                <a href="projects.html">Projects</a>
+            </li>
+
+            <li>
+                <a href="certifications.html" class="active">
+                    Certifications
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</nav>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<header class="hero">
+
+    <span class="hero-label">
+        CERTIFICATIONS & LEARNING
+    </span>
+
+    <h1>
+        Learning.
+        <span>Building.</span>
+        Growing.
+    </h1>
+
+    <p>
+        A collection of certifications, technical programs and
+        learning experiences that represent my continuous journey
+        in programming, problem solving, web development and technology.
+    </p>
+
+    <div class="hero-actions">
+
+        <a href="index.html" class="btn btn-primary">
+            ← Back to Portfolio
+        </a>
+
+        <a href="#certificates" class="btn btn-secondary">
+            Explore Certifications ↓
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     STATS
+========================================================= -->
+
+<section class="stats">
+
+    <div class="stat">
+        <span class="stat-number">8+</span>
+        <span class="stat-label">Certifications</span>
+    </div>
+
+    <div class="stat">
+        <span class="stat-number">5+</span>
+        <span class="stat-label">Technical Areas</span>
+    </div>
+
+    <div class="stat">
+        <span class="stat-number">4</span>
+        <span class="stat-label">Organizations</span>
+    </div>
+
+    <div class="stat">
+        <span class="stat-number">2025–26</span>
+        <span class="stat-label">Learning Period</span>
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CERTIFICATIONS
+========================================================= -->
+
+<section class="section" id="certificates">
+
+    <div class="section-header">
+
+        <span class="section-number">
+            01 / CERTIFICATIONS
+        </span>
+
+        <h2 class="section-title">
+            Technical achievements.
+        </h2>
+
+        <p class="section-description">
+            Each certification represents a step in developing
+            practical technical knowledge and strengthening my
+            foundation as a software developer.
+        </p>
+
+    </div>
+
+
+    <div class="cert-grid">
+
+
+        <!-- =====================================================
+             CERTIFICATE 1
+        ====================================================== -->
+
+        <article class="certificate">
+
+            <div class="cert-top">
+
+                <div class="cert-icon">
+                    ◈
+                </div>
+
+                <span class="cert-date">
+                    OCT 2025
+                </span>
+
+            </div>
+
+            <h3 class="cert-title">
+                Student Development Program on
+                Internet of Things (IoT)
+            </h3>
+
+            <p class="cert-issuer">
+                E & ICT Academy, IIT Kanpur
+            </p>
+
+            <p class="cert-description">
+                Successfully completed a Student Development Program
+                focused on Internet of Things concepts, sensors,
+                embedded systems and practical IoT applications.
+            </p>
+
+            <div class="skills">
+
+                <span class="skill">Internet of Things</span>
+                <span class="skill">Sensors</span>
+                <span class="skill">Embedded Systems</span>
+                <span class="skill">IoT Applications</span>
+                <span class="skill">Information Technology</span>
+
+            </div>
+
+            <div class="cert-footer">
+
+                <span class="verified">
+                    ✓ Completed
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================================
+             CERTIFICATE 2
+        ====================================================== -->
+
+        <article class="certificate">
+
+            <div class="cert-top">
+
+                <div class="cert-icon">
+                    &lt;/&gt;
+                </div>
+
+                <span class="cert-date">
+                    JUN 2026
+                </span>
+
+            </div>
+
+            <h3 class="cert-title">
+                C (Basic) Certificate
+            </h3>
+
+            <p class="cert-issuer">
+                HackerRank
+            </p>
+
+            <p class="cert-description">
+                Demonstrated proficiency in C programming fundamentals,
+                basic programming concepts and problem-solving through
+                HackerRank's certification assessment.
+            </p>
+
+            <div class="skills">
+
+                <span class="skill">C Programming</span>
+                <span class="skill">Programming Fundamentals</span>
+                <span class="skill">Problem Solving</span>
+
+            </div>
+
+            <div class="credential">
+                <strong>Credential ID:</strong>
+                be0dbf54f1af
+            </div>
+
+            <div class="cert-footer">
+
+                <span class="verified">
+                    ✓ HackerRank
+                </span>
+
+                <a
+                    href="https://www.hackerrank.com/certificates/be0dbf54f1af"
+                    target="_blank"
+                    class="verify-btn">
+                    Verify Credential →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================================
+             CERTIFICATE 3
+        ====================================================== -->
+
+        <article class="certificate">
+
+            <div class="cert-top">
+
+                <div class="cert-icon">
+                    Py
+                </div>
+
+                <span class="cert-date">
+                    JUN 2026
+                </span>
+
+            </div>
+
+            <h3 class="cert-title">
+                Complete Python Bootcamp –
+                Learn Python from Scratch
+            </h3>
+
+            <p class="cert-issuer">
+                CodeWithHarry
+            </p>
+
+            <p class="cert-description">
+                Completed a comprehensive Python programming course
+                covering Python fundamentals and core programming
+                concepts through structured learning and practice.
+            </p>
+
+            <div class="skills">
+
+                <span class="skill">Python</span>
+                <span class="skill">Programming Fundamentals</span>
+                <span class="skill">Problem Solving</span>
+
+            </div>
+
+            <div class="credential">
+                <strong>Credential ID:</strong>
+                CWH-COMPLETE-PYTHON-BOOTCAMP-LEARN-PYTHON-FROM-SCRATCH-1AIXMoQJ
+            </div>
+
+            <div class="cert-footer">
+
+                <span class="verified">
+                    ✓ Completed
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================================
+             CERTIFICATE 4
+        ====================================================== -->
+
+        <article class="certificate">
+
+            <div class="cert-top">
+
+                <div class="cert-icon">
+                    &lt;/&gt;
+                </div>
+
+                <span class="cert-date">
+                    JUN 2026
+                </span>
+
+            </div>
+
+            <h3 class="cert-title">
+                English Ultimate Web Development
+                Course 2026 – Build Modern Websites
+            </h3>
+
+            <p class="cert-issuer">
+                CodeWithHarry
+            </p>
+
+            <p class="cert-description">
+                Completed web development training focused on building
+                modern websites using HTML, CSS, JavaScript and
+                responsive web design principles.
+            </p>
+
+            <div class="skills">
+
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">Responsive Design</span>
+
+            </div>
+
+            <div class="credential">
+                <strong>Credential ID:</strong>
+                CWH-THE-ULTIMATE-WEB-DEV-COURSE-IAIXMoQJ
+            </div>
+
+            <div class="cert-footer">
+
+                <span class="verified">
+                    ✓ Completed
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================================
+             CERTIFICATE 5
+        ====================================================== -->
+
+        <article class="certificate">
+
+            <div class="cert-top">
+
+                <div class="cert-icon">
+                    ✦
+                </div>
+
+                <span class="cert-date">
+                    DEC 2025
+                </span>
+
+            </div>
+
+            <h3 class="cert-title">
+                Certificate of Participation in
+                Ideathon: Imagine-Innovate-Impact
+                of SAMWAD
+            </h3>
+
+            <p class="cert-issuer">
+                Unstop · MANIT Bhopal
+            </p>
+
+            <p class="cert-description">
+                Participated in an Ideathon focused on developing
+                innovative ideas for real-world challenges while
+                strengthening creative thinking, teamwork, presentation
+                and structured problem-solving skills.
+            </p>
+
+            <div class="skills">
+
+                <span class="skill">Project Management</span>
+                <span class="skill">HTML</span>
+                <span class="skill">Innovation</span>
+                <span class="skill">Problem Solving</span>
+
+            </div>
+
+            <div class="credential">
+                <strong>Credential ID:</strong>
+                12ea81d8-80ff-4dd1-a37b-542243454dfd
+            </div>
+
+            <div class="cert-footer">
+
+                <span class="verified">
+                    ✓ Participation
+                </span>
+
+                <a
+                    href="https://unstop.com/certificate-preview/12ea81d8-80ff-4dd1-a37b-542243454dfd"
+                    target="_blank"
+                    class="verify-btn">
+                    View Certificate →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================================
+             CERTIFICATE 6
+        ====================================================== -->
+
+        <article class="certificate">
+
+            <div class="cert-top">
+
+                <div class="cert-icon">
+                    ✓
+                </div>
+
+                <span class="cert-date">
+                    SEP 2025
+                </span>
+
+            </div>
+
+            <h3 class="cert-title">
+                Problem Solving (Basic)
+            </h3>
+
+            <p class="cert-issuer">
+                HackerRank
+            </p>
+
+            <p class="cert-description">
+                Demonstrated foundational problem-solving ability
+                through algorithmic thinking, logical reasoning,
+                analytical skills and programming challenges.
+            </p>
+
+            <div class="skills">
+
+                <span class="skill">Problem Solving</span>
+                <span class="skill">Logical Thinking</span>
+                <span class="skill">Algorithms</span>
+
+            </div>
+
+            <div class="credential">
+                <strong>Credential ID:</strong>
+                7aee09b8819b
+            </div>
+
+            <div class="cert-footer">
+
+                <span class="verified">
+                    ✓ HackerRank
+                </span>
+
+                <a
+                    href="https://www.hackerrank.com/certificates/7aee09b8819b"
+                    target="_blank"
+                    class="verify-btn">
+                    Verify Credential →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================================
+             CERTIFICATE 7
+        ====================================================== -->
+
+        <article class="certificate">
+
+            <div class="cert-top">
+
+                <div class="cert-icon">
+                    Py
+                </div>
+
+                <span class="cert-date">
+                    SEP 2025
+                </span>
+
+            </div>
+
+            <h3 class="cert-title">
+                Python (Basic)
+            </h3>
+
+            <p class="cert-issuer">
+                HackerRank
+            </p>
+
+            <p class="cert-description">
+                Demonstrated foundational knowledge of Python programming,
+                including core syntax, data handling, logic and
+                programming problem solving.
+            </p>
+
+            <div class="skills">
+
+                <span class="skill">Python</span>
+                <span class="skill">Programming</span>
+                <span class="skill">Problem Solving</span>
+
+            </div>
+
+            <div class="credential">
+                <strong>Credential ID:</strong>
+                1393dea7337e
+            </div>
+
+            <div class="cert-footer">
+
+                <span class="verified">
+                    ✓ HackerRank
+                </span>
+
+                <a
+                    href="https://www.hackerrank.com/certificates/1393dea7337e"
+                    target="_blank"
+                    class="verify-btn">
+                    Verify Credential →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================================
+             CERTIFICATE 8
+        ====================================================== -->
+
+        <article class="certificate">
+
+            <div class="cert-top">
+
+                <div class="cert-icon">
+                    &lt;/&gt;
+                </div>
+
+                <span class="cert-date">
+                    SEP 2025
+                </span>
+
+            </div>
+
+            <h3 class="cert-title">
+                HackerRank Programming Certificate
+            </h3>
+
+            <p class="cert-issuer">
+                HackerRank
+            </p>
+
+            <p class="cert-description">
+                A programming learning credential associated with
+                Python programming, representing continued practice
+                in programming fundamentals and technical problem solving.
+            </p>
+
+            <div class="skills">
+
+                <span class="skill">Python</span>
+                <span class="skill">Programming</span>
+
+            </div>
+
+            <div class="cert-footer">
+
+                <span class="verified">
+                    ✓ Completed
+                </span>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     LEARNING PHILOSOPHY
+========================================================= -->
+
+<section class="section">
+
+    <div class="philosophy">
+
+        <span class="philosophy-label">
+            MY LEARNING PHILOSOPHY
+        </span>
+
+        <h2>
+            Certificates document the journey.
+        </h2>
+
+        <p>
+            I don't want certifications to simply represent completed
+            courses. I use every learning experience as an opportunity
+            to build practical skills, strengthen fundamentals and
+            apply what I learn through projects and problem solving.
+        </p>
+
+        <div class="quote">
+            "Learn. Build. Improve."
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <p>
+        <strong>Vansh Choudhary</strong>
+        · BCA Student · Developer · Problem Solver
+    </p>
+
+    <p style="margin-top: 6px;">
+        Building skills. Solving problems. Creating solutions.
+    </p>
+
+</footer>
+
+
+</body>
+</html>

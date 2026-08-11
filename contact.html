@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Vansh Choudhary</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================================
+           CONTACT PAGE
+           ===================================================== */
+
+        .contact-page {
+            min-height: 100vh;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 100px 7%;
+
+            background:
+                radial-gradient(
+                    circle at 15% 20%,
+                    rgba(37, 99, 235, 0.15),
+                    transparent 30%
+                ),
+                radial-gradient(
+                    circle at 85% 80%,
+                    rgba(8, 145, 178, 0.12),
+                    transparent 30%
+                ),
+                #0b1120;
+        }
+
+
+        .contact-container {
+            width: 100%;
+            max-width: 1100px;
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+
+            gap: 60px;
+
+            align-items: center;
+        }
+
+
+        /* =====================================================
+           LEFT SIDE
+           ===================================================== */
+
+        .contact-intro {
+            color: #f8fafc;
+        }
+
+
+        .contact-label {
+            display: inline-block;
+
+            margin-bottom: 18px;
+
+            padding: 7px 14px;
+
+            border-radius: 30px;
+
+            background:
+                rgba(96, 165, 250, 0.10);
+
+            border:
+                1px solid rgba(96, 165, 250, 0.20);
+
+            color: #60a5fa;
+
+            font-size: 0.85rem;
+
+            font-weight: 700;
+
+            letter-spacing: 0.08em;
+
+            text-transform: uppercase;
+        }
+
+
+        .contact-intro h1 {
+            margin: 0 0 20px;
+
+            font-size: clamp(2.7rem, 6vw, 5rem);
+
+            line-height: 1.05;
+
+            letter-spacing: -0.05em;
+
+            color: #f8fafc;
+        }
+
+
+        .contact-intro h1 span {
+            background:
+                linear-gradient(
+                    135deg,
+                    #60a5fa,
+                    #22d3ee
+                );
+
+            -webkit-background-clip: text;
+            background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+        }
+
+
+        .contact-intro p {
+            max-width: 560px;
+
+            color: #cbd5e1;
+
+            font-size: 1.05rem;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           CONTACT INFORMATION
+           ===================================================== */
+
+        .contact-links {
+            margin-top: 35px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 14px;
+        }
+
+
+        .contact-link {
+            display: flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            width: fit-content;
+
+            padding: 12px 16px;
+
+            border-radius: 12px;
+
+            color: #cbd5e1;
+
+            text-decoration: none;
+
+            border:
+                1px solid rgba(148, 163, 184, 0.12);
+
+            background:
+                rgba(255, 255, 255, 0.035);
+
+            transition: 0.3s ease;
+        }
+
+
+        .contact-link:hover {
+            transform: translateX(6px);
+
+            color: #ffffff;
+
+            border-color:
+                rgba(96, 165, 250, 0.30);
+
+            background:
+                rgba(96, 165, 250, 0.08);
+        }
+
+
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 10px;
+
+            background:
+                rgba(37, 99, 235, 0.15);
+
+            color: #60a5fa;
+
+            font-weight: 800;
+        }
+
+
+        /* =====================================================
+           CONTACT CARD
+           ===================================================== */
+
+        .contact-card {
+            padding: 35px;
+
+            border-radius: 22px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #162338,
+                    #111c2e
+                );
+
+            border:
+                1px solid rgba(96, 165, 250, 0.18);
+
+            box-shadow:
+                0 25px 70px rgba(0, 0, 0, 0.30);
+        }
+
+
+        .contact-card h2 {
+            margin-top: 0;
+
+            color: #f8fafc;
+
+            font-size: 1.7rem;
+        }
+
+
+        .contact-card > p {
+            color: #94a3b8;
+
+            margin-bottom: 28px;
+        }
+
+
+        /* =====================================================
+           FORM
+           ===================================================== */
+
+        .contact-form {
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 18px;
+        }
+
+
+        .form-group {
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 8px;
+        }
+
+
+        .form-group label {
+            color: #cbd5e1;
+
+            font-size: 0.9rem;
+
+            font-weight: 600;
+        }
+
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+
+            box-sizing: border-box;
+
+            padding: 13px 15px;
+
+            border-radius: 10px;
+
+            border:
+                1px solid rgba(148, 163, 184, 0.18);
+
+            outline: none;
+
+            background:
+                rgba(2, 6, 23, 0.55);
+
+            color: #f8fafc;
+
+            font-family: inherit;
+
+            font-size: 0.95rem;
+
+            transition: 0.3s ease;
+        }
+
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #64748b;
+        }
+
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #60a5fa;
+
+            box-shadow:
+                0 0 0 3px rgba(96, 165, 250, 0.10);
+        }
+
+
+        .form-group textarea {
+            min-height: 130px;
+
+            resize: vertical;
+        }
+
+
+        /* =====================================================
+           SEND BUTTON
+           ===================================================== */
+
+        .send-button {
+            margin-top: 5px;
+
+            padding: 14px 22px;
+
+            border: none;
+
+            border-radius: 11px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #2563eb,
+                    #0891b2
+                );
+
+            color: #ffffff;
+
+            font-size: 0.95rem;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: 0.3s ease;
+
+            box-shadow:
+                0 10px 25px rgba(37, 99, 235, 0.20);
+        }
+
+
+        .send-button:hover {
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 15px 35px rgba(37, 99, 235, 0.32);
+        }
+
+
+        /* =====================================================
+           BACK TO HOME
+           ===================================================== */
+
+        .back-home {
+            position: absolute;
+
+            top: 25px;
+
+            left: 7%;
+
+            color: #94a3b8;
+
+            text-decoration: none;
+
+            font-size: 0.9rem;
+
+            font-weight: 600;
+
+            transition: 0.3s ease;
+        }
+
+
+        .back-home:hover {
+            color: #60a5fa;
+
+            transform: translateX(-3px);
+        }
+
+
+        /* =====================================================
+           MOBILE
+           ===================================================== */
+
+        @media (max-width: 800px) {
+
+            .contact-page {
+                padding: 100px 6% 60px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+
+                gap: 40px;
+            }
+
+            .contact-intro h1 {
+                font-size: 3rem;
+            }
+
+            .contact-card {
+                padding: 25px;
+            }
+
+            .back-home {
+                left: 6%;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <main class="contact-page">
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
+
+
+        <div class="contact-container">
+
+
+            <!-- LEFT SIDE -->
+
+            <div class="contact-intro">
+
+                <span class="contact-label">
+                    Let's Connect
+                </span>
+
+                <h1>
+                    Let's build something
+                    <span>meaningful.</span>
+                </h1>
+
+                <p>
+                    I'm always open to connecting with fellow
+                    developers, students, recruiters, and people
+                    interested in technology and software development.
+                </p>
+
+
+                <div class="contact-links">
+
+                    <a
+                        href="https://github.com/VanshDhattarwal"
+                        target="_blank"
+                        class="contact-link"
+                    >
+
+                        <span class="contact-icon">
+                            GH
+                        </span>
+
+                        GitHub
+
+                    </a>
+
+
+                    <a
+                        href="https://www.linkedin.com/in/vansh-choudhary-61513b381/"
+                        target="_blank"
+                        class="contact-link"
+                    >
+
+                        <span class="contact-icon">
+                            in
+                        </span>
+
+                        LinkedIn
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+
+            <div class="contact-card">
+
+                <h2>
+                    Send me a message
+                </h2>
+
+                <p>
+                    Have an opportunity, idea, or question?
+                    Feel free to reach out.
+                </p>
+
+
+                <form class="contact-form">
+
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Your name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="your@email.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            placeholder="Tell me about your idea..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="send-button"
+                    >
+                        Send Message →
+                    </button>
+
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
